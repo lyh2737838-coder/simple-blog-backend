@@ -1,0 +1,9 @@
+# Java 编译文件 
+target/ 
+*.class 
+# IDEA 配置 
+.idea/ 
+*.iml 
+# 系统文件 
+Thumbs.db 
+.DS_Store 
